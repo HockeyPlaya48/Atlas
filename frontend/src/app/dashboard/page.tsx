@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Link from "next/link";
 import { AGENTS } from "@/lib/agents";
 import { Agent, Activity, AgentStatus } from "@/types";
 
@@ -150,6 +151,12 @@ export default function Dashboard() {
             <div className="rounded-full bg-green-500/10 px-3 py-1 text-xs font-medium text-green-400">
               3 agents active
             </div>
+            <Link
+              href="/dashboard/wallets"
+              className="rounded-full bg-zinc-800 px-3 py-1 text-xs font-medium text-zinc-300 hover:text-white transition-colors"
+            >
+              Wallets
+            </Link>
             <div className="h-8 w-8 rounded-full bg-zinc-800" />
           </div>
         </div>
